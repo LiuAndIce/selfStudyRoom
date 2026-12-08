@@ -1,0 +1,13 @@
+/target/
+/data/
+/核验工作区/
+/运行包/
+*.zip
+*.log
+*.iml
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
